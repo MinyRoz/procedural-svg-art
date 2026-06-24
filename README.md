@@ -5,6 +5,8 @@ infinitely scalable **SVG** artwork from a seed. Everything runs in the browser 
 no build step, no server, no tracking. Pick an algorithm, a palette, a density,
 and a seed; the same seed always reproduces the same artwork.
 
+**▶ Live demo: https://minyroz.github.io/procedural-svg-art/**
+
 ![Six generators: flow field, circle packing, subdivision, truchet tiles, layered waves, orbits](docs/preview.svg)
 
 ## ✨ Features
