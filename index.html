@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Procedural SVG Art Generator</title>
+    <meta
+      name="description"
+      content="An open-source procedural art generator that produces downloadable, scalable SVG artwork from a seed."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23ff6b35'/></svg>"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="panel">
+        <header class="brand">
+          <h1>Procedural<span>SVG</span></h1>
+          <p>Seeded generative art · exports clean, scalable SVG</p>
+        </header>
+
+        <section class="control">
+          <label class="control-label">Generator</label>
+          <div id="generators" class="chips"></div>
+        </section>
+
+        <section class="control">
+          <label class="control-label">Palette</label>
+          <div id="palettes" class="swatches"></div>
+        </section>
+
+        <section class="control">
+          <label class="control-label" for="density">
+            Density <span id="density-value">60%</span>
+          </label>
+          <input id="density" type="range" min="10" max="100" value="60" />
+        </section>
+
+        <section class="control">
+          <label class="control-label" for="seed-input">Seed</label>
+          <div class="seed-row">
+            <input id="seed-input" type="text" spellcheck="false" />
+            <button id="randomize-btn" class="icon-btn" title="Randomize (Space)">⟳</button>
+          </div>
+        </section>
+
+        <section class="actions">
+          <button id="download-btn" class="primary">Download SVG</button>
+          <button id="copy-btn" class="secondary">Copy SVG</button>
+        </section>
+
+        <footer class="hint">
+          <kbd>Space</kbd> randomize · <kbd>S</kbd> save · open source (MIT)
+        </footer>
+      </aside>
+
+      <main class="canvas-wrap">
+        <div id="stage" class="stage" aria-label="Generated artwork"></div>
+      </main>
+    </div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
